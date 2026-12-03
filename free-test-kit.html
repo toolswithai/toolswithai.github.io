@@ -1,0 +1,63 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Free test kit: ElevenLabs voiceover cost test · ToolsWithAI</title>
+<meta name="description" content="A free script that measures the credits, wait time and accuracy of ElevenLabs API voiceovers, with our measured results to compare.">
+<style>
+  body { margin: 0; font: 18px/1.6 "Segoe UI", system-ui, sans-serif; color: #e2e8f0; background: #1e293b; }
+  main { max-width: 760px; margin: 0 auto; padding: 56px 24px; }
+  h1 { font-size: 40px; margin: 0 0 8px; color: #f8fafc; }
+  h2 { font-size: 24px; margin-top: 40px; color: #7dd3fc; }
+  a { color: #7dd3fc; }
+  .muted { color: #94a3b8; }
+  .button { display: inline-block; margin: 16px 0 4px; padding: 14px 24px; border-radius: 8px; background: #7dd3fc;
+            color: #0f172a; font-weight: 600; text-decoration: none; }
+  .button:hover { background: #bae6fd; }
+  .note { margin-top: 40px; padding: 16px 20px; border-left: 4px solid #7dd3fc; background: #0f172a; }
+  code { font-family: Consolas, "Cascadia Mono", monospace; font-size: 16px; color: #f8fafc; }
+  footer { margin-top: 56px; padding-top: 20px; border-top: 1px solid #334155; font-size: 15px; }
+</style>
+</head>
+<body>
+<main>
+  <h1>Free test kit</h1>
+  <p class="muted">ToolsWithAI Test Kit #1: the ElevenLabs voiceover cost test</p>
+
+  <p>This is the test behind our video
+  <a href="https://www.youtube.com/watch?v=P363733oOfY">"ElevenLabs API: An 8-Minute Voiceover From One Command (Real Credit Cost)"</a>,
+  packaged so you can run it with your own ElevenLabs API key and put your numbers next to ours.</p>
+
+  <a class="button" href="downloads/toolswithai-voiceover-cost-test.zip" download>Download the kit (ZIP, 18 KB)</a>
+  <p class="muted">Free, MIT license. Python 3.9 or newer. The test itself needs no extra packages.</p>
+
+  <h2>What it measures</h2>
+  <ul>
+    <li>Credits charged by each model (from the API's own <code>character-cost</code> header), per 1,000 characters and
+        per minute of audio</li>
+    <li>Wait time, speed and audio length</li>
+    <li>Optional: accuracy, as the word error rate of a Whisper transcript against the text</li>
+  </ul>
+  <p>It starts as a dry run that spends nothing, and a safety cap stops it before it uses more credits than you allow.</p>
+
+  <h2>What's inside</h2>
+  <ul>
+    <li><code>voiceover_cost_test.py</code>: the test</li>
+    <li><code>README.md</code>: setup in about 5 minutes, every option, and our results</li>
+    <li><code>our_results.json</code>: our measured numbers (2026-11-27, Creator plan)</li>
+    <li><code>test_script.txt</code>: the original short story we test with</li>
+    <li><code>.env.example</code>, <code>requirements-optional.txt</code> and an MIT <code>LICENSE</code></li>
+  </ul>
+
+  <div class="note">
+    <strong>Want the next test?</strong> Subscribe to
+    <a href="https://www.youtube.com/@ToolsWithAI2026">ToolsWithAI on YouTube</a>.
+  </div>
+
+  <footer>
+    <a href="https://www.youtube.com/@ToolsWithAI2026">ToolsWithAI on YouTube</a> · <a href="index.html">Home</a>
+  </footer>
+</main>
+</body>
+</html>
